@@ -7,6 +7,7 @@ import WhyChooseUsSection from '@/components/landing/WhyChooseUsSection';
 import CTABanner from '@/components/landing/CTABanner';
 import Footer from '@/components/landing/Footer';
 import SEOHead from '@/components/SEOHead';
+import SBECertification from '@/components/SBECertification';
 
 export default function Home() {
   const scrollToContact = () => {
@@ -26,6 +27,7 @@ export default function Home() {
       />
       <Navbar onContactClick={scrollToContact} />
       <HeroSection onContactClick={scrollToContact} />
+      <SBECertification />
       <ServicesSection />
       <ProjectsSection />
       <WhyChooseUsSection />

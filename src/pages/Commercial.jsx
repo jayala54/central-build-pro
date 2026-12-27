@@ -4,6 +4,7 @@ import { Building2, CheckCircle, ChevronRight, Phone } from 'lucide-react';
 import Navbar from '@/components/landing/Navbar';
 import Footer from '@/components/landing/Footer';
 import SEOHead from '@/components/SEOHead';
+import SBECertification from '@/components/SBECertification';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
 import ServiceAreaLinks from '@/components/ServiceAreaLinks';
@@ -98,6 +99,7 @@ export default function Commercial() {
           </div>
         </section>
 
+        <SBECertification />
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-[1.2fr_0.8fr] gap-12">
             <div className="space-y-5 text-slate-600 leading-relaxed">

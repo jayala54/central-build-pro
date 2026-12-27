@@ -7,6 +7,7 @@ export const staticRoutes = [
   { path: '/Services', changefreq: 'monthly', priority: '0.9' },
   { path: '/Projects', changefreq: 'monthly', priority: '0.8' },
   { path: '/About', changefreq: 'monthly', priority: '0.8' },
+  { path: '/OrangeCountySBE', changefreq: 'monthly', priority: '0.9' },
   { path: '/Contact', changefreq: 'monthly', priority: '0.9' },
   { path: '/Blog', changefreq: 'weekly', priority: '0.8' },
   { path: '/commercial-remodel-kissimmee-taco-bell', changefreq: 'monthly', priority: '0.8' },

@@ -135,13 +135,19 @@ export default function SEOHead({
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Custom Steel Gate Fabrication and Installation' } },
       ],
     },
-    hasCredential: {
+    hasCredential: [{
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'license',
       name: 'Florida Certified Building Contractor',
       recognizedBy: { '@type': 'Organization', name: 'Florida DBPR' },
       identifier: 'CBC1269175',
-    },
+    }, {
+      '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'Business certification',
+      name: 'Orange County Small Business Enterprise (SBE) Certification',
+      recognizedBy: { '@type': 'Organization', name: 'Orange County Florida Business Development Division', url: 'https://www.ocfl.net/VendorServices/SmallBusinessVendors.aspx' },
+      url: `${SITE_URL}/OrangeCountySBE/`,
+    }],
   };
 
   const websiteJsonLd = {

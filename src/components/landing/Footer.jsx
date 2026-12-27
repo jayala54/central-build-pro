@@ -16,6 +16,7 @@ export default function Footer() {
               Residential and commercial general contractor serving Orlando and Central Florida.
             </p>
             <p className="text-amber-500 font-medium text-sm mt-1">License #CBC1269175</p>
+            <Link to="/OrangeCountySBE/" className="inline-block text-amber-400 text-sm font-medium mt-2 hover:underline">Orange County SBE Certified</Link>
           </div>
 
           <div className="mt-0 md:mt-6">

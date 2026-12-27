@@ -4,6 +4,7 @@ import AboutSection from '../components/landing/AboutSection';
 import ServiceAreasSection from '../components/landing/ServiceAreasSection';
 import Footer from '../components/landing/Footer';
 import SEOHead from '@/components/SEOHead';
+import SBECertification from '@/components/SBECertification';
 
 export default function About() {
   const scrollToContact = () => {
@@ -26,6 +27,7 @@ export default function About() {
       </header>
       <div>
         <AboutSection />
+        <SBECertification />
         <ServiceAreasSection />
       </div>
       <Footer />

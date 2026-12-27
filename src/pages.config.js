@@ -4,6 +4,7 @@ const Home = React.lazy(() => import('./pages/Home'));
 const Services = React.lazy(() => import('./pages/Services'));
 const Projects = React.lazy(() => import('./pages/Projects'));
 const About = React.lazy(() => import('./pages/About'));
+const OrangeCountySBE = React.lazy(() => import('./pages/OrangeCountySBE'));
 const Contact = React.lazy(() => import('./pages/Contact'));
 const Blog = React.lazy(() => import('./pages/Blog'));
 const TacoBellRepipeKissimmee = React.lazy(() => import('./pages/TacoBellRepipeKissimmee'));
@@ -53,6 +54,7 @@ export const PAGES = {
     "Services": Services,
     "Projects": Projects,
     "About": About,
+    "OrangeCountySBE": OrangeCountySBE,
     "Contact": Contact,
     "Blog": Blog,
     "commercial-remodel-kissimmee-taco-bell": TacoBellRepipeKissimmee,
